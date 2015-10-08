@@ -1,5 +1,5 @@
 # Required software
-sudo apt-get install cifs-utils
+    sudo apt-get install cifs-utils
 
 # List of drives
 A list of available drives is on <https://sinf.hevs.ch/Ressources/Reseau/Lecteurs-reseau>
