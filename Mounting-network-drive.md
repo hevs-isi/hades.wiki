@@ -1,3 +1,5 @@
+This is how to mount a network drive from a virtual machine.
+
 # Required software
     sudo apt-get install cifs-utils
 
