@@ -7,3 +7,4 @@
 * After the install
     * suto apt-get install openssh-server x11vnc
     * rm /etc/hostname # will enable hostname from dhcp
+    * noatime for /
