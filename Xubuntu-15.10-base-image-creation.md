@@ -8,20 +8,4 @@
     * suto apt-get install openssh-server x11vnc
     * rm /etc/hostname # will enable hostname from dhcp
     * noatime for /
-    * create the file /lib/systemd/system/x11vnc.service with the following contains:
-```
-#/lib/systemd/system/x11vnc.service
-[Unit]
-Description=Start x11vnc at startup.
-After=multi-user.target
-
-[Service]
-Type=simple
-ExecStart=/usr/bin/x11vnc -auth guess -forever -loop -noxdamage -repeat -listen localhost -rfbport 5900 -shared
-[Install]
-WantedBy=multi-user.target
-```
-
-    * systemctl daemon-reload
-    * systemctl enable x11vnc
-    * service x11vnc start
+    * create the file /etc/X11/Xsession.d/00_x11vnc containing `x11vnc -auth guess -listen localhost -rfbport 5900 &`
