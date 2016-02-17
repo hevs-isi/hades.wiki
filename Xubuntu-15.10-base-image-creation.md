@@ -21,6 +21,7 @@ ExecStart=/usr/bin/x11vnc -auth guess -forever -loop -noxdamage -repeat -listen 
 [Install]
 WantedBy=multi-user.target
 ```
+
     * systemctl daemon-reload
     * systemctl enable x11vnc
     * service x11vnc start
