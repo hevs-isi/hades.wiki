@@ -4,7 +4,7 @@ This is how to mount a network drive from a virtual machine.
     sudo apt-get install cifs-utils
 
 # List of drives
-A list of available drives is on <https://sinf.hevs.ch/Ressources/Reseau/Lecteurs-reseau>
+A list of available drives is [here](https://sinf.hevs.ch/fr-fr/Ressources/R%C3%A9seau/Lecteurs-r%C3%A9seau)
 
 # Example - mount once
 Mounting `i:\` in `./toto`
