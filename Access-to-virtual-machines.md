@@ -1,3 +1,5 @@
+:exclamation: This documentation is **obsolete** and has been moved to the [hades documentation website](http://hevs-isi.github.io/hades/doc/ssh/)
+
 # Prerequisites
 * Your ssh public key must be enabled on hades.
 * Supported ssh clients : openssh-client (linux, OSX, cygwin), putty **does not work**.
@@ -13,4 +15,3 @@ Send your key to the [[staff|Staff]] by email, then you key will be added to had
 # Access your virtual machine through ssh
 * Find the vm IP address using the web interface > Project > Compute > Instance > "IP address" column
 * `ssh -o "ProxyCommand ssh sshfwd@hades.hevs.ch -W %h:%p" cluster@VIRTUAL_MACHINE_IP_ADDRESS`
-
