@@ -1,3 +1,7 @@
+:exclamation: This documentation is **obsolete** and has been moved to the [hades documentation website](http://hevs-isi.github.io/hades/doc/file-transfer/)
+
+
+
 This is how to mount a network drive from a virtual machine.
 
 # Required software
