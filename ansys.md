@@ -32,9 +32,12 @@ WantedBy=multi-user.target
 
 * enable the service `systemctl daemon-reload && systemctl enable vncserver@:0.service && service vncserver@:0 start`
 
-*now connect through vnc
+* sudo yum install -y bzip2-libs expat fontconfig freetype giflib glib2 glibc libdrm libpng12 unzip 
+* unzip ELECTRONICS_170_LINX64.zip
+* now connect through vnc
 
-sudo -i
+mkdir 
 export ANS_IGNOREOS=1
 export ANSOFT_DEBUG_MODE=1
-yum install bzip2-libs expat fontconfig freetype giflib glib2 glibc libdrm libpng12
+./Electronics_170_linx64/install
+    * Install Electromagnetic suite
