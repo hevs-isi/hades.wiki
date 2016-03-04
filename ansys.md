@@ -10,7 +10,7 @@
 yum -y install epel-release
 sed -i -e "s/\]$/\]\npriority=5/g" /etc/yum.repos.d/epel.repo # set [priority=5]
 yum -y groups install "Xfce"
-* sudo yum install -y bzip2-libs expat fontconfig freetype giflib glib2 glibc libdrm libpng12 unzip java vnc-server bc
+* sudo yum install -y bzip2-libs expat fontconfig freetype giflib glib2 glibc libdrm libpng12 unzip java vnc-server bc htop
 ```
 create the file `/etc/systemd/system/vncserver@:0.service` with this content:
 ```
